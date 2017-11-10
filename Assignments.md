@@ -1,4 +1,4 @@
-##Section 1 - Data Self-Portrait
+## Section 1 - Data Self-Portrait
 
 [Ari Melenciano](https://arijazmin.squarespace.com/data-art/2017/9/27/uber-everywhere)
 
