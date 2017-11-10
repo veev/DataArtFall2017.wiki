@@ -1,11 +1,12 @@
-###Section 1 - Data Self-Portrait
+##Section 1 - Data Self-Portrait
+
 [Ari Melenciano](https://arijazmin.squarespace.com/data-art/2017/9/27/uber-everywhere)
 
 [Jinhee Ahn](http://www.jinheeahn.com/2017/09/24/data-self-portrait/)
 
 [Lin Yang](https://www.linyang.work/data-art)
 
-[Manning Qu]()
+Manning Qu
 
 [Pilar Gomez-Ruiz](http://itp.pilargomezruiz.com/2017/09/27/a-snapshot-of-body-mind-data-self-portrait/)
 
@@ -15,7 +16,7 @@
 
 [Nanou Dimachki](http://www.nanoud.com/2017/09/25/how-messages-sound/)
 
-[Nitish Wakalkar]()
+[Nitish Wakalkar](http://www.nitishitp.com/data-art/2017/9/17/self-portraits)
 
 [Or Fleisher](http://itp.orfleisher.com/2017/09/24/self-portrait-mean-emotion/)
 
@@ -29,6 +30,6 @@
 
 [Wenqi Li](https://www.wenqili.com/blog/2017/9/25/data-art-week-2-quantified-self-portrait)
 
-[Yuhan Zhang]()
+[Yuhan Zhang](http://www.yuhanzhang.com/data-art/)
 
-[Yuan Chen]()
+[Yuan Chen](http://www.yuan12.com/blog?category=Data+Art)
