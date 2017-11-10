@@ -33,3 +33,39 @@ Manning Qu
 [Yuhan Zhang](http://www.yuhanzhang.com/data-art/)
 
 [Yuan Chen](http://www.yuan12.com/blog?category=Data+Art)
+
+## Section 2 - Annotated Archive
+
+[Ari Melenciano](https://arijazmin.squarespace.com/data-art/2017/9/27/uber-everywhere)
+
+[Jinhee Ahn](http://www.jinheeahn.com/2017/09/24/data-self-portrait/)
+
+[Lin Yang](https://www.linyang.work/data-art)
+
+Manning Qu
+
+[Pilar Gomez-Ruiz](http://itp.pilargomezruiz.com/2017/09/27/a-snapshot-of-body-mind-data-self-portrait/)
+
+[Kenzo Nakamura](http://www.kenzonakamura.com/Data-Self-Portrait)
+
+[Mithru Swarna](http://blog.mithru.com/data-art-chess-data/)
+
+[Nanou Dimachki](http://www.nanoud.com/2017/09/25/how-messages-sound/)
+
+[Nitish Wakalkar](http://www.nitishitp.com/data-art/2017/9/17/self-portraits)
+
+[Or Fleisher](http://itp.orfleisher.com/2017/09/24/self-portrait-mean-emotion/)
+
+[Pan Pan](https://www.panpanux.work/itp-blog/2017/9/25/data-art-homework-1-data-aesthetic)
+
+[Stephanie Koltun](http://anotheridea.co/2017/09/30/data-self-portrait/)
+
+[Swapna Joshi](http://www.swapna.net/blog/category/data-art/)
+
+[Shelley Hu](http://www.shelleyhu.com/2017/09/25/pastic-7/)
+
+[Wenqi Li](https://www.wenqili.com/blog/2017/9/25/data-art-week-2-quantified-self-portrait)
+
+[Yuhan Zhang](http://www.yuhanzhang.com/data-art/)
+
+[Yuan Chen](http://www.yuan12.com/blog?category=Data+Art)
