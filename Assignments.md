@@ -1,4 +1,4 @@
-## Section 1 - Data Self-Portrait
+## Data Self-Portrait
 
 [Ari Melenciano](https://arijazmin.squarespace.com/data-art/2017/9/27/uber-everywhere)
 
@@ -34,11 +34,11 @@ Manning Qu
 
 [Yuan Chen](http://www.yuan12.com/blog?category=Data+Art)
 
-## Section 2 - Annotated Archive
+## Annotated Archive
 
-[Ari Melenciano](https://arijazmin.squarespace.com/data-art/2017/9/27/uber-everywhere)
+[Ari Melenciano](http://www.ariciano.com/data-art/2017/10/23/pop-culture-poetry)
 
-[Jinhee Ahn](http://www.jinheeahn.com/2017/09/24/data-self-portrait/)
+Jinhee Ahn
 
 [Lin Yang](https://www.linyang.work/data-art)
 
