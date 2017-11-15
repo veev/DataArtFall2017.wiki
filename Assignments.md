@@ -38,7 +38,7 @@
 
 [Ari Melenciano](http://www.ariciano.com/data-art/2017/10/23/pop-culture-poetry)
 
-Jinhee Ahn
+[Jinhee Ahn](http://itp.jinheeahn.com/2017/11/03/work-with-text/)
 
 [Lin Yang](https://www.linyang.work/data-art)
 
