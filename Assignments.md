@@ -6,7 +6,7 @@
 
 [Lin Yang](https://www.linyang.work/data-art)
 
-Manning Qu
+[Manning Qu](https://manningqu.wordpress.com/2017/10/14/falling-a-tangible-data-self-portrait/)
 
 [Pilar Gomez-Ruiz](http://itp.pilargomezruiz.com/2017/09/27/a-snapshot-of-body-mind-data-self-portrait/)
 
@@ -42,7 +42,7 @@ Jinhee Ahn
 
 [Lin Yang](https://www.linyang.work/data-art)
 
-Manning Qu
+[Manning Qu](https://manningqu.wordpress.com/2017/10/23/the-one-with-friends/)
 
 [Pilar Gomez-Ruiz](http://itp.pilargomezruiz.com/2017/09/27/a-snapshot-of-body-mind-data-self-portrait/)
 
