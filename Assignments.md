@@ -56,7 +56,7 @@
 
 [Or Fleisher](http://itp.orfleisher.com/2017/09/24/self-portrait-mean-emotion/)
 
-[Pan Pan](https://www.panpanux.work/itp-blog/2017/9/25/data-art-homework-1-data-aesthetic)
+[Pan Pan](https://panpanstudio.wordpress.com/2017/11/15/data-art-homework-2-friends/)
 
 [Stephanie Koltun](http://anotheridea.co/2017/09/30/data-self-portrait/)
 
@@ -93,7 +93,7 @@ https://docs.google.com/a/nyu.edu/presentation/d/1aXMhrvvnb0YCFJJoI-rBCAtt6AaGZo
 
 [Or Fleisher]
 
-[Pan Pan]
+[Pan Pan](https://panpanstudio.wordpress.com/2017/11/15/data-art-homework-3-mindrider-map/)
 
 [Stephanie Koltun](http://anotheridea.co/2017/11/12/instagram-directions-and-other-spatial-experiments/)
 
