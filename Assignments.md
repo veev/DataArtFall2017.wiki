@@ -69,3 +69,39 @@
 [Yuhan Zhang](http://www.yuhanzhang.com/data-art/)
 
 [Yuan Chen](http://www.yuan12.com/blog?category=Data+Art)
+
+## Spatial Data Practice
+
+[Ari Melenciano]()
+
+[Jinhee Ahn]()
+
+[Lin Yang]()
+
+[Manning Qu]()
+
+[Pilar Gomez-Ruiz]()
+
+[Kenzo Nakamura]()
+
+[Mithru Swarna](http://blog.mithru.com/homicide-a-feeling/)
+
+[Nanou Dimachki]()
+
+[Nitish Wakalkar]()
+
+[Or Fleisher]()
+
+[Pan Pan]()
+
+[Stephanie Koltun]()
+
+[Swapna Joshi]()
+
+[Shelley Hu]()
+
+[Wenqi Li]()
+
+[Yuhan Zhang]()
+
+[Yuan Chen]()
