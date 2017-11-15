@@ -72,36 +72,37 @@
 
 ## Spatial Data Practice
 
-[Ari Melenciano]()
+[Ari Melenciano](http://www.ariciano.com/data-art/2017/11/13/interactive-cartography-aesthetic-exploration)
 
-[Jinhee Ahn]()
+[Jinhee Ahn]
 
-[Lin Yang]()
+[Lin Yang](https://www.linyang.work/data-space)
 
-[Manning Qu]()
+[Manning Qu]
 
-[Pilar Gomez-Ruiz]()
+[Pilar Gomez-Ruiz](
+https://docs.google.com/a/nyu.edu/presentation/d/1aXMhrvvnb0YCFJJoI-rBCAtt6AaGZo7bWfBguiMTnHg/edit?usp=sharing)
 
-[Kenzo Nakamura]()
+[Kenzo Nakamura]
 
 [Mithru Swarna](http://blog.mithru.com/homicide-a-feeling/)
 
-[Nanou Dimachki]()
+[Nanou Dimachki]
 
-[Nitish Wakalkar]()
+[Nitish Wakalkar](http://www.nitishitp.com/data-art/2017/11/12/data-publics)
 
-[Or Fleisher]()
+[Or Fleisher]
 
-[Pan Pan]()
+[Pan Pan]
 
-[Stephanie Koltun]()
+[Stephanie Koltun](http://anotheridea.co/2017/11/12/instagram-directions-and-other-spatial-experiments/)
 
-[Swapna Joshi]()
+[Swapna Joshi](https://docs.google.com/presentation/d/1AmXGee2mbbPRf-Sn_V57D1EgnxTS8brTd-6d1iID6Bw/edit#slide=id.g285b18f09c_0_3984)
 
-[Shelley Hu]()
+[Shelley Hu]
 
-[Wenqi Li]()
+[Wenqi Li]
 
-[Yuhan Zhang]()
+[Yuhan Zhang]
 
-[Yuan Chen]()
+[Yuan Chen]
